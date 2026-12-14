@@ -31,8 +31,10 @@ The reports are organised week-wise for easy access.
 ## Week 04
 
 - [Day 1 to Day 6 Reports](Week%2004%20%28Day%201%20to%20Day%206%29.zip)
+  ## Final Foundations Capstone Test
 
-## Final Foundations Capstone Test
+- [Week 04 - Test Report](Week%2004%20-%20Test%20Report.pdf)
 
-The final test deliverables will be added after completion.
+
+
 
