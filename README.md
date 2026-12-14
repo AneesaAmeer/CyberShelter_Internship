@@ -15,7 +15,7 @@ The reports are organised week-wise for easy access.
 
 ## Week 01
 
-- [Day 1 to Day 6 Report](Week%2001%20%28%20Day%201-Day%206%29.docx)
+- [Day 1 to Day 6 Report](https://github.com/AneesaAmeer/CyberShelter_Internship/blob/main/Week%2001%20%20(%20Day%201-Day%206).docx)
 - [Week 01 Test Report](Week%2001-Test%20Report.pdf)
 
 ## Week 02
